@@ -53,3 +53,10 @@ Suggestions, bug reports and contributions are welcome.
 ## License
 
 See the LICENSE file for licensing information.
+
+## Credits
+
+Monster models were created using Claude AI and Blender,
+with assistance from the roblox-model skill by TwinPlayz.
+
+https://github.com/twinplayz-yt/roblox-model
