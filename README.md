@@ -1,7 +1,25 @@
 # Roblox Monster Pack
 
 A standalone monster collection for Roblox developers, featuring 21 unique fantasy monsters with custom idle animations.
+## Monster Showcase
 
+A selection of creatures included in the monster pack.
+
+<p align="center">
+  <img src="images/verdant-king.png" width="48%">
+  <img src="images/leaf-dragon.png" width="48%">
+</p>
+
+<p align="center">
+  <img src="images/ancient-ent.png" width="32%">
+  <img src="images/stone-golem.png" width="32%">
+  <img src="images/magic-deer.png" width="32%">
+</p>
+
+<p align="center">
+  <img src="images/deer.png" width="32%">
+  <img src="images/mushroom-slime.png" width="32%">
+</p>
 ## Features
 
 - 21 unique monster models
